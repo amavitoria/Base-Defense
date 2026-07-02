@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compilar Jogo",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-g",
+        "*.cpp",
+        "-o", "jogo.exe",
+        "-I", "SFML-2.6.1/include",
+        "-L", "SFML-2.6.1/lib",
+        "-lsfml-graphics", "-lsfml-window", "-lsfml-system"
+      ],
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}
